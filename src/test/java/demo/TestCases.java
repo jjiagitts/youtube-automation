@@ -258,7 +258,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
                 }
                 System.out.println("End testCase05");
         }
-
+// run before method
         @BeforeTest
         public void startBrowser() {
                 System.setProperty("java.util.logging.config.file", "logging.properties");
